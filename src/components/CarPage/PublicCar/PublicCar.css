@@ -1,0 +1,28 @@
+.carlist-title{
+    display: flex;
+    flex-direction: column;
+}
+
+.carlist-title label{
+    font-size: 18px;
+    display: flex;
+    gap: 10px;
+}
+
+.card-content {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* เริ่มต้น 2 คอลัมน์ */
+  gap: 10px;
+}
+
+@media (min-width: 1600px) {
+  .card-content {
+    grid-template-columns: repeat(3, 1fr); /* จอกว้างมาก -> 3 คอลัมน์ */
+  }
+}
+
+@media (max-width: 768px) {
+  .card-content {
+    grid-template-columns: 1fr; /* มือถือ -> 1 คอลัมน์ */
+  }
+}

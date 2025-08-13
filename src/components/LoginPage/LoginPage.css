@@ -1,0 +1,44 @@
+
+.login-box{
+    margin-top: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    .login-content{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 25px;
+        width: 350px;
+        padding: 40px 10px;
+        border-radius: 10px;
+        background-color: rgb(233, 233, 233);
+        box-shadow: 0 1px 3px 0 rgb(144, 144, 144);
+
+    }
+    label{
+        font-size: 30px;
+        font-weight: 600;
+    }
+    .username-box{
+        label{
+            font-size: 22px;
+            font-weight: 500;
+        }
+    }
+    .password-box{
+        label{
+            font-size: 24px;
+            font-weight: 500;
+        }
+    }
+    .invalid-login{
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        background-color: rgb(255, 171, 171);
+        color: #a10c0c;
+    }
+}
